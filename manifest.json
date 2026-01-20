@@ -1,0 +1,53 @@
+{
+  "item": {
+    "name": "开心消消乐",
+    "description": "高度还原的米环版《开心消消乐》，界面精致美观、操作丝滑流畅、超多关卡等你挑战",
+    "preview": [
+      "preview.png",
+      "preview2.png",
+      "preview3.png"
+    ],
+    "icon": "icon.png",
+    "source_url": "",
+    "author": [
+      {
+        "name": "SkillMan",
+        "author_url": "https://games.skillman.asia"
+      }
+    ]
+  },
+  "downloads": {
+    "n66": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(米环9).rpk"
+    },
+    "n67": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(米环9Pro).rpk"
+    },
+    "o66": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(米环10).rpk"
+    },
+    "o66nfc": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(米环10).rpk"
+    },
+    "o62": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(米环S4).rpk"
+    },
+    "o65": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(红米手表5&6).rpk"
+    },
+    "o65m": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(红米手表5&6).rpk"
+    },
+    "p65": {
+      "version": "1.0.0",
+      "file_name": "/rpks/V1.0.0/开心消消乐(红米手表5&6).rpk"
+    }
+  }
+}
